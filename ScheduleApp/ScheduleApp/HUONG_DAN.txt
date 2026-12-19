@@ -1,0 +1,16 @@
+CÁCH TẠO FILE APK
+1. Cài Android Studio (miễn phí): developer.android.com/studio
+2. Giải nén thư mục này, mở Android Studio > Open > chọn thư mục ScheduleApp. Chờ Gradle tải xong (cần mạng, lần đầu hơi lâu).
+3. Menu Build > Build Bundle(s) / APK(s) > Build APK(s).
+4. File nằm ở app/build/outputs/apk/debug/app-debug.apk. Chép vào điện thoại và cài (bật "Cài từ nguồn không xác định").
+Yêu cầu Android 10 trở lên. Dữ liệu lưu trong app; file Excel xuất ra thư mục Download.
+Lưu ý: đăng nhập vân tay không chạy trong bản app này, dùng mã PIN.
+
+CÁCH KHÁC: BUILD TRÊN GITHUB (không cần cài Android Studio)
+1. Tạo tài khoản github.com (miễn phí), bấm New repository, đặt tên bất kỳ.
+2. Bấm "uploading an existing file", kéo TOÀN BỘ nội dung thư mục ScheduleApp vào (nhớ cả thư mục ẩn .github), rồi Commit.
+3. Vào tab Actions, chờ "Build APK" chạy xong (khoảng 5 phút, dấu tích xanh).
+4. Bấm vào lần chạy đó, kéo xuống mục Artifacts, tải "Schedule-apk" (file zip chứa app-debug.apk).
+
+DÙNG ĐÚNG BIỂU TƯỢNG CỦA BẠN
+Chép file icon-512.png (biểu tượng app của bạn, hình vuông) vào thư mục ngoài cùng của repo GitHub (cùng chỗ với settings.gradle). Lần build sau app sẽ dùng icon đó. Không có file này thì dùng biểu tượng mặc định trong project.
