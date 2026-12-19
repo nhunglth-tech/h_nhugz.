@@ -20,14 +20,14 @@ jobs:
       - name: Cai dat Gradle
         uses: gradle/actions/setup-gradle@v3
         with:
-          gradle-version: '8.7' # Phien ban pho bien cho Android
+          gradle-version: '8.7' 
 
       - name: Build file APK
-        working-directory: "ScheduleApp (1)/ScheduleApp"
+        working-directory: "ScheduleApp /ScheduleApp"
         run: gradle assembleDebug
 
       - name: Tai file APK len de download
         uses: actions/upload-artifact@v4
         with:
           name: ScheduleApp-APK
-          path: "ScheduleApp (1)/ScheduleApp/app/build/outputs/apk/debug/*.apk"
+          path: "ScheduleApp /ScheduleApp/app/build/outputs/apk/debug/*.apk"
